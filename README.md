@@ -38,12 +38,6 @@ Menu: `mask` → `▬BarCensorRegions`
 | `invert_mask` | bool | invert the mask |
 | `region_expand` | px | grow the block (`rectangle`) or dilate the mask (`conform_mask`) |
 
-## Installation
-
-```bash
-cd ComfyUI/custom_nodes
-git clone https://github.com/InfinityTechnology/ComfyUI-BarCensor-Regions.git
-```
 
 Restart ComfyUI. Dependencies (torch, numpy, opencv-python) ship with ComfyUI.
 
